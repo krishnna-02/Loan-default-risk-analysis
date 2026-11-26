@@ -77,7 +77,3 @@ loan-default-risk-analysis/
 
 Python, Pandas, NumPy, Matplotlib, Seaborn, SciPy
 
-## Author
-
-**<Your Name>**
-<Class / College> | <GitHub link>
